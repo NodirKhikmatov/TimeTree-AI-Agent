@@ -1,0 +1,561 @@
+{
+  "user_id": 8501004,
+  "generated_at": "2026-05-14T19:58:33.010707+00:00",
+  "structured_profile": {
+    "user_id": 8501004,
+    "profile_device": {
+      "timezone": "Asia/Seoul",
+      "city": "Seongnam-si",
+      "lang": "ko",
+      "os_name": "ios"
+    },
+    "calendars": [
+      {
+        "calendar_id": 90000005,
+        "name": "우리둘♡",
+        "purpose_normalized": "lover",
+        "role": 0,
+        "calendar_author_id": 8501003,
+        "other_member_user_ids": [
+          8501003
+        ]
+      },
+      {
+        "calendar_id": 90000006,
+        "name": "개인",
+        "purpose_normalized": "private",
+        "role": 1,
+        "calendar_author_id": 8501004,
+        "other_member_user_ids": []
+      }
+    ],
+    "activity_summary": {
+      "visible_event_count": 41,
+      "authored_visible_event_count": 16,
+      "first_event_date": "2026-01-05",
+      "last_event_date": "2026-03-28",
+      "analysis_timezone": "Asia/Seoul"
+    },
+    "event_counts_by_calendar_purpose": {
+      "lover": 30,
+      "private": 11
+    },
+    "top_authored_titles": [
+      {
+        "title": "필라테스",
+        "count": 2
+      },
+      {
+        "title": "본가",
+        "count": 2
+      },
+      {
+        "title": "연차",
+        "count": 2
+      },
+      {
+        "title": "치과",
+        "count": 1
+      },
+      {
+        "title": "데이트🍽️",
+        "count": 1
+      },
+      {
+        "title": "생일🎂",
+        "count": 1
+      },
+      {
+        "title": "💅",
+        "count": 1
+      },
+      {
+        "title": "미용실",
+        "count": 1
+      },
+      {
+        "title": "하준 생일🎂",
+        "count": 1
+      },
+      {
+        "title": "영화🎬",
+        "count": 1
+      },
+      {
+        "title": "카페☕",
+        "count": 1
+      },
+      {
+        "title": "건강검진",
+        "count": 1
+      }
+    ],
+    "weekday_distribution_visible": {
+      "Monday": 1,
+      "Tuesday": 2,
+      "Wednesday": 1,
+      "Thursday": 2,
+      "Friday": 9,
+      "Saturday": 15,
+      "Sunday": 11
+    },
+    "hour_of_day_distribution_timed_visible": {
+      "8": 1,
+      "10": 6,
+      "11": 3,
+      "12": 4,
+      "14": 2,
+      "15": 1,
+      "18": 4,
+      "19": 6
+    },
+    "recent_visible_events_sample": [
+      {
+        "event_id": "f31b5f3000ea405d88284cf9c0d02492",
+        "title": "벚꽃🌸",
+        "start_at_ts": "2026-03-28 10:00:00",
+        "end_at_ts": "2026-03-28 17:00:00",
+        "all_day": false,
+        "calendar_id": 90000005,
+        "calendar_purpose": "lover",
+        "author_id": 8501003,
+        "self_authored": false
+      },
+      {
+        "event_id": "4c130f22ffc1464fa38cc8318d8015b3",
+        "title": "데이트",
+        "start_at_ts": "2026-03-21 15:00:00",
+        "end_at_ts": "2026-03-21 22:00:00",
+        "all_day": false,
+        "calendar_id": 90000005,
+        "calendar_purpose": "lover",
+        "author_id": 8501004,
+        "self_authored": true
+      },
+      {
+        "event_id": "79b96de71dca476ca68ec7a2a3c5b83a",
+        "title": "본가",
+        "start_at_ts": "2026-03-15 10:00:00",
+        "end_at_ts": "2026-03-15 18:00:00",
+        "all_day": false,
+        "calendar_id": 90000006,
+        "calendar_purpose": "private",
+        "author_id": 8501004,
+        "self_authored": true
+      },
+      {
+        "event_id": "1895c7e385f843af815c26bfa9e676dc",
+        "title": "서연 본가",
+        "start_at_ts": "2026-03-15 00:00:00",
+        "end_at_ts": "2026-03-15 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000005,
+        "calendar_purpose": "lover",
+        "author_id": 8501003,
+        "self_authored": false
+      },
+      {
+        "event_id": "62edaf009b9949e49868ec486f16e866",
+        "title": "서연이네",
+        "start_at_ts": "2026-03-14 12:00:00",
+        "end_at_ts": "2026-03-14 18:00:00",
+        "all_day": false,
+        "calendar_id": 90000005,
+        "calendar_purpose": "lover",
+        "author_id": 8501003,
+        "self_authored": false
+      },
+      {
+        "event_id": "7a8810b3b7774d24925606a9d9f260e6",
+        "title": "건강검진",
+        "start_at_ts": "2026-03-10 08:00:00",
+        "end_at_ts": "2026-03-10 12:00:00",
+        "all_day": false,
+        "calendar_id": 90000006,
+        "calendar_purpose": "private",
+        "author_id": 8501004,
+        "self_authored": true
+      },
+      {
+        "event_id": "f13915b47c234acebf1d3b3e11722e38",
+        "title": "여행✈️",
+        "start_at_ts": "2026-03-08 00:00:00",
+        "end_at_ts": "2026-03-08 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000005,
+        "calendar_purpose": "lover",
+        "author_id": 8501003,
+        "self_authored": false
+      },
+      {
+        "event_id": "9727f22c92314a32bc560a6f41cdd90f",
+        "title": "연차",
+        "start_at_ts": "2026-03-07 00:00:00",
+        "end_at_ts": "2026-03-07 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000006,
+        "calendar_purpose": "private",
+        "author_id": 8501004,
+        "self_authored": true
+      },
+      {
+        "event_id": "0368c4fe50fe44aa9e35c278326d44a0",
+        "title": "여행✈️",
+        "start_at_ts": "2026-03-07 00:00:00",
+        "end_at_ts": "2026-03-07 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000005,
+        "calendar_purpose": "lover",
+        "author_id": 8501003,
+        "self_authored": false
+      },
+      {
+        "event_id": "ea0fb8adcb5a496796d27d654349f7bf",
+        "title": "서연 회식",
+        "start_at_ts": "2026-03-06 19:00:00",
+        "end_at_ts": "2026-03-06 22:00:00",
+        "all_day": false,
+        "calendar_id": 90000005,
+        "calendar_purpose": "lover",
+        "author_id": 8501003,
+        "self_authored": false
+      },
+      {
+        "event_id": "c242a89119f04f2cb91cb81e7bb96577",
+        "title": "카페☕",
+        "start_at_ts": "2026-03-01 14:00:00",
+        "end_at_ts": "2026-03-01 17:00:00",
+        "all_day": false,
+        "calendar_id": 90000005,
+        "calendar_purpose": "lover",
+        "author_id": 8501004,
+        "self_authored": true
+      },
+      {
+        "event_id": "b3f498e19aa349d69b892e21866e2291",
+        "title": "영화🎬",
+        "start_at_ts": "2026-02-28 19:00:00",
+        "end_at_ts": "2026-02-28 22:00:00",
+        "all_day": false,
+        "calendar_id": 90000005,
+        "calendar_purpose": "lover",
+        "author_id": 8501004,
+        "self_authored": true
+      },
+      {
+        "event_id": "290dfef5d61d4bf291b37f03ee7ff7ac",
+        "title": "하준 생일🎂",
+        "start_at_ts": "2026-02-28 00:00:00",
+        "end_at_ts": "2026-02-28 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000005,
+        "calendar_purpose": "lover",
+        "author_id": 8501004,
+        "self_authored": true
+      },
+      {
+        "event_id": "d6761171431c404f9b3be6aa86652118",
+        "title": "미용실",
+        "start_at_ts": "2026-02-22 11:00:00",
+        "end_at_ts": "2026-02-22 13:00:00",
+        "all_day": false,
+        "calendar_id": 90000006,
+        "calendar_purpose": "private",
+        "author_id": 8501004,
+        "self_authored": true
+      },
+      {
+        "event_id": "11b03d1744104667b0b436cb40e8367f",
+        "title": "데이트",
+        "start_at_ts": "2026-02-21 11:00:00",
+        "end_at_ts": "2026-02-21 17:00:00",
+        "all_day": false,
+        "calendar_id": 90000005,
+        "calendar_purpose": "lover",
+        "author_id": 8501003,
+        "self_authored": false
+      },
+      {
+        "event_id": "01628b632e4a4b5bb68456602dc8b1a3",
+        "title": "100일❤️",
+        "start_at_ts": "2026-02-14 18:00:00",
+        "end_at_ts": "2026-02-14 22:00:00",
+        "all_day": false,
+        "calendar_id": 90000005,
+        "calendar_purpose": "lover",
+        "author_id": 8501003,
+        "self_authored": false
+      },
+      {
+        "event_id": "db353d6e8ce34a5e8d152599526b4afb",
+        "title": "💅",
+        "start_at_ts": "2026-02-14 14:00:00",
+        "end_at_ts": "2026-02-14 15:30:00",
+        "all_day": false,
+        "calendar_id": 90000006,
+        "calendar_purpose": "private",
+        "author_id": 8501004,
+        "self_authored": true
+      },
+      {
+        "event_id": "d3b460ceb8954cc0994d194fb7d630ed",
+        "title": "연차",
+        "start_at_ts": "2026-02-14 00:00:00",
+        "end_at_ts": "2026-02-14 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000006,
+        "calendar_purpose": "private",
+        "author_id": 8501004,
+        "self_authored": true
+      },
+      {
+        "event_id": "eb00420ec11941f3829ae41c648ed703",
+        "title": "서연 동기 저녁",
+        "start_at_ts": "2026-02-13 19:00:00",
+        "end_at_ts": "2026-02-13 22:00:00",
+        "all_day": false,
+        "calendar_id": 90000005,
+        "calendar_purpose": "lover",
+        "author_id": 8501003,
+        "self_authored": false
+      },
+      {
+        "event_id": "481e8f2e16d748d786ac32367bbc0cec",
+        "title": "필라테스",
+        "start_at_ts": "2026-02-08 10:00:00",
+        "end_at_ts": "2026-02-08 11:00:00",
+        "all_day": false,
+        "calendar_id": 90000006,
+        "calendar_purpose": "private",
+        "author_id": 8501004,
+        "self_authored": true
+      },
+      {
+        "event_id": "67dc808e13924dacbeb71da91c0a4fb7",
+        "title": "서연 필라테스",
+        "start_at_ts": "2026-02-08 10:00:00",
+        "end_at_ts": "2026-02-08 11:00:00",
+        "all_day": false,
+        "calendar_id": 90000005,
+        "calendar_purpose": "lover",
+        "author_id": 8501003,
+        "self_authored": false
+      },
+      {
+        "event_id": "7a2b668f3265432e99cffe236a962d8d",
+        "title": "밥",
+        "start_at_ts": "2026-02-07 12:00:00",
+        "end_at_ts": "2026-02-07 13:30:00",
+        "all_day": false,
+        "calendar_id": 90000005,
+        "calendar_purpose": "lover",
+        "author_id": 8501003,
+        "self_authored": false
+      },
+      {
+        "event_id": "00142938e2604d71b0b1614fa57fd8f7",
+        "title": "서연 회식",
+        "start_at_ts": "2026-01-30 19:00:00",
+        "end_at_ts": "2026-01-30 22:00:00",
+        "all_day": false,
+        "calendar_id": 90000005,
+        "calendar_purpose": "lover",
+        "author_id": 8501003,
+        "self_authored": false
+      },
+      {
+        "event_id": "4c1f904cc41f4d8d94ed49d830627d21",
+        "title": "생일🎂",
+        "start_at_ts": "2026-01-30 00:00:00",
+        "end_at_ts": "2026-01-30 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000006,
+        "calendar_purpose": "private",
+        "author_id": 8501004,
+        "self_authored": true
+      },
+      {
+        "event_id": "69dd847980fd42d3bbbeb31882bc18bd",
+        "title": "서연 생일🎂",
+        "start_at_ts": "2026-01-30 00:00:00",
+        "end_at_ts": "2026-01-30 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000005,
+        "calendar_purpose": "lover",
+        "author_id": 8501003,
+        "self_authored": false
+      },
+      {
+        "event_id": "f11c70d557aa4f13b9466d7606a1be1e",
+        "title": "본가",
+        "start_at_ts": "2026-01-25 11:00:00",
+        "end_at_ts": "2026-01-25 17:00:00",
+        "all_day": false,
+        "calendar_id": 90000006,
+        "calendar_purpose": "private",
+        "author_id": 8501004,
+        "self_authored": true
+      },
+      {
+        "event_id": "6cbd07ee06114f27853a3ea5943be811",
+        "title": "서연 본가",
+        "start_at_ts": "2026-01-25 00:00:00",
+        "end_at_ts": "2026-01-25 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000005,
+        "calendar_purpose": "lover",
+        "author_id": 8501003,
+        "self_authored": false
+      },
+      {
+        "event_id": "ae2cb31f78ec4dcc84c6bd85fa5f2850",
+        "title": "데이트🍽️",
+        "start_at_ts": "2026-01-24 18:00:00",
+        "end_at_ts": "2026-01-24 22:00:00",
+        "all_day": false,
+        "calendar_id": 90000005,
+        "calendar_purpose": "lover",
+        "author_id": 8501004,
+        "self_authored": true
+      },
+      {
+        "event_id": "e4c8eac307144bbd9cb921cffae79504",
+        "title": "서연 환영회",
+        "start_at_ts": "2026-01-23 19:00:00",
+        "end_at_ts": "2026-01-23 21:30:00",
+        "all_day": false,
+        "calendar_id": 90000005,
+        "calendar_purpose": "lover",
+        "author_id": 8501003,
+        "self_authored": false
+      },
+      {
+        "event_id": "2990a0dae743474c86f4c171dbb957f5",
+        "title": "치과",
+        "start_at_ts": "2026-01-22 18:30:00",
+        "end_at_ts": "2026-01-22 19:30:00",
+        "all_day": false,
+        "calendar_id": 90000006,
+        "calendar_purpose": "private",
+        "author_id": 8501004,
+        "self_authored": true
+      },
+      {
+        "event_id": "7a62dbdc29d44036b69c282beb537b40",
+        "title": "데이트🍽️",
+        "start_at_ts": "2026-01-17 12:00:00",
+        "end_at_ts": "2026-01-17 15:00:00",
+        "all_day": false,
+        "calendar_id": 90000005,
+        "calendar_purpose": "lover",
+        "author_id": 8501003,
+        "self_authored": false
+      },
+      {
+        "event_id": "7750a31f3ba3480c943073d23760f316",
+        "title": "서연 회식",
+        "start_at_ts": "2026-01-16 19:00:00",
+        "end_at_ts": "2026-01-16 22:00:00",
+        "all_day": false,
+        "calendar_id": 90000005,
+        "calendar_purpose": "lover",
+        "author_id": 8501003,
+        "self_authored": false
+      },
+      {
+        "event_id": "e6b1ccd3d9484995b2f74d1fe75b0782",
+        "title": "필라테스",
+        "start_at_ts": "2026-01-11 10:00:00",
+        "end_at_ts": "2026-01-11 11:00:00",
+        "all_day": false,
+        "calendar_id": 90000006,
+        "calendar_purpose": "private",
+        "author_id": 8501004,
+        "self_authored": true
+      },
+      {
+        "event_id": "e73d03e83bdb4ebf896164f203cb1d53",
+        "title": "서연 필라테스",
+        "start_at_ts": "2026-01-11 10:00:00",
+        "end_at_ts": "2026-01-11 11:00:00",
+        "all_day": false,
+        "calendar_id": 90000005,
+        "calendar_purpose": "lover",
+        "author_id": 8501003,
+        "self_authored": false
+      },
+      {
+        "event_id": "dfbd4230589341b19e88c25e4c40bdd6",
+        "title": "데이트💗",
+        "start_at_ts": "2026-01-10 12:00:00",
+        "end_at_ts": "2026-01-10 18:00:00",
+        "all_day": false,
+        "calendar_id": 90000005,
+        "calendar_purpose": "lover",
+        "author_id": 8501003,
+        "self_authored": false
+      },
+      {
+        "event_id": "581d2b718935448e91bd592bdf318f21",
+        "title": "서연 환영회",
+        "start_at_ts": "2026-01-09 18:30:00",
+        "end_at_ts": "2026-01-09 21:00:00",
+        "all_day": false,
+        "calendar_id": 90000005,
+        "calendar_purpose": "lover",
+        "author_id": 8501003,
+        "self_authored": false
+      },
+      {
+        "event_id": "fdba3bf5dc484f1bb6e95db15dfbe0a2",
+        "title": "서연 연수",
+        "start_at_ts": "2026-01-09 00:00:00",
+        "end_at_ts": "2026-01-09 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000005,
+        "calendar_purpose": "lover",
+        "author_id": 8501003,
+        "self_authored": false
+      },
+      {
+        "event_id": "db9fbbe60b974c4c81a584cf6439869c",
+        "title": "서연 연수",
+        "start_at_ts": "2026-01-08 00:00:00",
+        "end_at_ts": "2026-01-08 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000005,
+        "calendar_purpose": "lover",
+        "author_id": 8501003,
+        "self_authored": false
+      },
+      {
+        "event_id": "cfa9b3be4a934c4e9191769b658c4aa4",
+        "title": "서연 연수",
+        "start_at_ts": "2026-01-07 00:00:00",
+        "end_at_ts": "2026-01-07 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000005,
+        "calendar_purpose": "lover",
+        "author_id": 8501003,
+        "self_authored": false
+      },
+      {
+        "event_id": "93996f2651674b1795e17e81697aee00",
+        "title": "서연 연수",
+        "start_at_ts": "2026-01-06 00:00:00",
+        "end_at_ts": "2026-01-06 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000005,
+        "calendar_purpose": "lover",
+        "author_id": 8501003,
+        "self_authored": false
+      }
+    ],
+    "data_limits": [
+      "나이/직업/관계 등 명시 프로필 없음(제공 users.json 필드만 존재)",
+      "캘린더에 보이는 이벤트만 관측; 비공개 추정 불가"
+    ]
+  },
+  "llm_narrative_error": "Error code: 400 - {'error': {'message': 'Authentication Error - Expired Key. Key Expiry time 2026-05-14 14:59:59.795000+00:00 and current time 2026-05-14 19:58:33.321537+00:00', 'type': 'expired_key', 'param': 'sk-...pFdA', 'code': '400'}}",
+  "deterministic_narrative": "관측 기간(가시 이벤트): 2026-01-05 ~ 2026-03-28\n보이는 일정 수: 41, 그중 본인이 작성: 16\n캘린더 용도별 개수: {'lover': 30, 'private': 11}\n본인 작성 상위 제목: [{'title': '필라테스', 'count': 2}, {'title': '본가', 'count': 2}, {'title': '연차', 'count': 2}, {'title': '치과', 'count': 1}, {'title': '데이트🍽️', 'count': 1}]"
+}

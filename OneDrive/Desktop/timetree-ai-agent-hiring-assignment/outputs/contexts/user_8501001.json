@@ -1,0 +1,563 @@
+{
+  "user_id": 8501001,
+  "generated_at": "2026-05-14T19:58:32.151065+00:00",
+  "structured_profile": {
+    "user_id": 8501001,
+    "profile_device": {
+      "timezone": "Asia/Seoul",
+      "city": "Seoul",
+      "lang": "ko",
+      "os_name": "ios"
+    },
+    "calendars": [
+      {
+        "calendar_id": 90000001,
+        "name": "우리가족🏠",
+        "purpose_normalized": "family",
+        "role": 0,
+        "calendar_author_id": 8501002,
+        "other_member_user_ids": [
+          8501002,
+          8501003
+        ]
+      },
+      {
+        "calendar_id": 90000002,
+        "name": "개인",
+        "purpose_normalized": "private",
+        "role": 1,
+        "calendar_author_id": 8501001,
+        "other_member_user_ids": []
+      }
+    ],
+    "activity_summary": {
+      "visible_event_count": 152,
+      "authored_visible_event_count": 109,
+      "first_event_date": "2026-01-01",
+      "last_event_date": "2026-03-31",
+      "analysis_timezone": "Asia/Seoul"
+    },
+    "event_counts_by_calendar_purpose": {
+      "private": 90,
+      "family": 62
+    },
+    "top_authored_titles": [
+      {
+        "title": "E",
+        "count": 11
+      },
+      {
+        "title": "필라테스",
+        "count": 10
+      },
+      {
+        "title": "N",
+        "count": 10
+      },
+      {
+        "title": "OFF",
+        "count": 8
+      },
+      {
+        "title": "D",
+        "count": 8
+      },
+      {
+        "title": "주",
+        "count": 7
+      },
+      {
+        "title": "이브",
+        "count": 6
+      },
+      {
+        "title": "야",
+        "count": 6
+      },
+      {
+        "title": "오프",
+        "count": 5
+      },
+      {
+        "title": "수진 OFF",
+        "count": 4
+      },
+      {
+        "title": "하준 과외비",
+        "count": 3
+      },
+      {
+        "title": "●희망오프",
+        "count": 2
+      }
+    ],
+    "weekday_distribution_visible": {
+      "Thursday": 19,
+      "Friday": 22,
+      "Saturday": 23,
+      "Sunday": 31,
+      "Monday": 17,
+      "Tuesday": 18,
+      "Wednesday": 22
+    },
+    "hour_of_day_distribution_timed_visible": {
+      "8": 3,
+      "9": 5,
+      "10": 26,
+      "11": 5,
+      "12": 1,
+      "14": 5,
+      "15": 4,
+      "16": 2,
+      "18": 1
+    },
+    "recent_visible_events_sample": [
+      {
+        "event_id": "848243212bda488a937b0dfaad6654ed",
+        "title": "D",
+        "start_at_ts": "2026-03-31 00:00:00",
+        "end_at_ts": "2026-03-31 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000002,
+        "calendar_purpose": "private",
+        "author_id": 8501001,
+        "self_authored": true
+      },
+      {
+        "event_id": "6df45bc6430c4a11a7fd15b56a116a65",
+        "title": "치과",
+        "start_at_ts": "2026-03-30 15:30:00",
+        "end_at_ts": "2026-03-30 16:30:00",
+        "all_day": false,
+        "calendar_id": 90000002,
+        "calendar_purpose": "private",
+        "author_id": 8501001,
+        "self_authored": true
+      },
+      {
+        "event_id": "227027e5353f4b25b35ef4d287be9d4c",
+        "title": "D",
+        "start_at_ts": "2026-03-30 00:00:00",
+        "end_at_ts": "2026-03-30 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000002,
+        "calendar_purpose": "private",
+        "author_id": 8501001,
+        "self_authored": true
+      },
+      {
+        "event_id": "e4172bbb62ab4ca6ab3e251cf2f8121d",
+        "title": "필라테스",
+        "start_at_ts": "2026-03-29 10:00:00",
+        "end_at_ts": "2026-03-29 11:30:00",
+        "all_day": false,
+        "calendar_id": 90000002,
+        "calendar_purpose": "private",
+        "author_id": 8501001,
+        "self_authored": true
+      },
+      {
+        "event_id": "96bfd116a64b482faeb5a9975c2d4280",
+        "title": "오프",
+        "start_at_ts": "2026-03-29 00:00:00",
+        "end_at_ts": "2026-03-29 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000002,
+        "calendar_purpose": "private",
+        "author_id": 8501001,
+        "self_authored": true
+      },
+      {
+        "event_id": "4dd28d87f23d47bba1c8d1d7f9a6becc",
+        "title": "가족사진",
+        "start_at_ts": "2026-03-28 10:00:00",
+        "end_at_ts": "2026-03-28 12:00:00",
+        "all_day": false,
+        "calendar_id": 90000001,
+        "calendar_purpose": "family",
+        "author_id": 8501001,
+        "self_authored": true
+      },
+      {
+        "event_id": "745b3366fdde469baca47d84c8a5999a",
+        "title": "N",
+        "start_at_ts": "2026-03-26 00:00:00",
+        "end_at_ts": "2026-03-26 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000002,
+        "calendar_purpose": "private",
+        "author_id": 8501001,
+        "self_authored": true
+      },
+      {
+        "event_id": "fee461a2c29441dbbf73b95d440666e4",
+        "title": "월세",
+        "start_at_ts": "2026-03-25 00:00:00",
+        "end_at_ts": "2026-03-25 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000001,
+        "calendar_purpose": "family",
+        "author_id": 8501002,
+        "self_authored": false
+      },
+      {
+        "event_id": "4d3d584308d1484da71ba123192488fb",
+        "title": "E",
+        "start_at_ts": "2026-03-24 00:00:00",
+        "end_at_ts": "2026-03-24 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000002,
+        "calendar_purpose": "private",
+        "author_id": 8501001,
+        "self_authored": true
+      },
+      {
+        "event_id": "f21fc85e259d46f2b0cb9ed12328a137",
+        "title": "장보기",
+        "start_at_ts": "2026-03-22 10:00:00",
+        "end_at_ts": "2026-03-22 12:00:00",
+        "all_day": false,
+        "calendar_id": 90000001,
+        "calendar_purpose": "family",
+        "author_id": 8501002,
+        "self_authored": false
+      },
+      {
+        "event_id": "d345b19bbdc543b082ee7c2f107e5bae",
+        "title": "주",
+        "start_at_ts": "2026-03-22 00:00:00",
+        "end_at_ts": "2026-03-22 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000002,
+        "calendar_purpose": "private",
+        "author_id": 8501001,
+        "self_authored": true
+      },
+      {
+        "event_id": "95ed2c140fbf434b844d257ec0b7764a",
+        "title": "결혼기념일",
+        "start_at_ts": "2026-03-22 00:00:00",
+        "end_at_ts": "2026-03-22 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000001,
+        "calendar_purpose": "family",
+        "author_id": 8501002,
+        "self_authored": false
+      },
+      {
+        "event_id": "e83c9bb1919647d0aefd6f1e0da6f9e6",
+        "title": "필라테스",
+        "start_at_ts": "2026-03-21 10:00:00",
+        "end_at_ts": "2026-03-21 11:30:00",
+        "all_day": false,
+        "calendar_id": 90000002,
+        "calendar_purpose": "private",
+        "author_id": 8501001,
+        "self_authored": true
+      },
+      {
+        "event_id": "6a9e078413ea491084b275aad49a11a8",
+        "title": "오프",
+        "start_at_ts": "2026-03-21 00:00:00",
+        "end_at_ts": "2026-03-21 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000002,
+        "calendar_purpose": "private",
+        "author_id": 8501001,
+        "self_authored": true
+      },
+      {
+        "event_id": "48234195f38d42fd9299bb7a55ad7f00",
+        "title": "하준 환송회",
+        "start_at_ts": "2026-03-20 18:00:00",
+        "end_at_ts": "2026-03-20 21:00:00",
+        "all_day": false,
+        "calendar_id": 90000001,
+        "calendar_purpose": "family",
+        "author_id": 8501002,
+        "self_authored": false
+      },
+      {
+        "event_id": "55a5c055d04a45ef84da767ab855a0af",
+        "title": "필라테스",
+        "start_at_ts": "2026-03-20 10:00:00",
+        "end_at_ts": "2026-03-20 11:30:00",
+        "all_day": false,
+        "calendar_id": 90000002,
+        "calendar_purpose": "private",
+        "author_id": 8501001,
+        "self_authored": true
+      },
+      {
+        "event_id": "124d6713572245de943d6b7d3d88fd85",
+        "title": "OFF",
+        "start_at_ts": "2026-03-20 00:00:00",
+        "end_at_ts": "2026-03-20 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000002,
+        "calendar_purpose": "private",
+        "author_id": 8501001,
+        "self_authored": true
+      },
+      {
+        "event_id": "cd498c93cfae4e8d8db76f0471f242cd",
+        "title": "관리비",
+        "start_at_ts": "2026-03-20 00:00:00",
+        "end_at_ts": "2026-03-20 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000001,
+        "calendar_purpose": "family",
+        "author_id": 8501002,
+        "self_authored": false
+      },
+      {
+        "event_id": "ba2e58f1784844aba022f0b97f747fd5",
+        "title": "N",
+        "start_at_ts": "2026-03-19 00:00:00",
+        "end_at_ts": "2026-03-19 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000002,
+        "calendar_purpose": "private",
+        "author_id": 8501001,
+        "self_authored": true
+      },
+      {
+        "event_id": "61a86492e0ea47a4944164e2fce90489",
+        "title": "야",
+        "start_at_ts": "2026-03-18 00:00:00",
+        "end_at_ts": "2026-03-18 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000002,
+        "calendar_purpose": "private",
+        "author_id": 8501001,
+        "self_authored": true
+      },
+      {
+        "event_id": "a0aefe5f7b6845fdae2d70ce7aeb13df",
+        "title": "E",
+        "start_at_ts": "2026-03-16 00:00:00",
+        "end_at_ts": "2026-03-16 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000002,
+        "calendar_purpose": "private",
+        "author_id": 8501001,
+        "self_authored": true
+      },
+      {
+        "event_id": "041f99abbce04b9fb41cab4db3fe33e2",
+        "title": "마트",
+        "start_at_ts": "2026-03-15 14:00:00",
+        "end_at_ts": "2026-03-15 16:00:00",
+        "all_day": false,
+        "calendar_id": 90000001,
+        "calendar_purpose": "family",
+        "author_id": 8501001,
+        "self_authored": true
+      },
+      {
+        "event_id": "0f3521e470b8477e9f29ba574f8f29b3",
+        "title": "D",
+        "start_at_ts": "2026-03-15 00:00:00",
+        "end_at_ts": "2026-03-15 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000002,
+        "calendar_purpose": "private",
+        "author_id": 8501001,
+        "self_authored": true
+      },
+      {
+        "event_id": "a48c3e258eb54627aab71a9bb3563cc4",
+        "title": "수진 생일🎂",
+        "start_at_ts": "2026-03-15 00:00:00",
+        "end_at_ts": "2026-03-15 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000001,
+        "calendar_purpose": "family",
+        "author_id": 8501002,
+        "self_authored": false
+      },
+      {
+        "event_id": "3881aa96b47c4a19a652ecfe4e064455",
+        "title": "출근",
+        "start_at_ts": "2026-03-14 15:30:00",
+        "end_at_ts": "2026-03-14 16:30:00",
+        "all_day": false,
+        "calendar_id": 90000002,
+        "calendar_purpose": "private",
+        "author_id": 8501001,
+        "self_authored": true
+      },
+      {
+        "event_id": "f81ce7f6f966489ab9f8d6cb811ba1e2",
+        "title": "하준 이사",
+        "start_at_ts": "2026-03-14 09:00:00",
+        "end_at_ts": "2026-03-14 18:00:00",
+        "all_day": false,
+        "calendar_id": 90000001,
+        "calendar_purpose": "family",
+        "author_id": 8501002,
+        "self_authored": false
+      },
+      {
+        "event_id": "e43f9d845bea4bcea05f8b32645f45a0",
+        "title": "D",
+        "start_at_ts": "2026-03-14 00:00:00",
+        "end_at_ts": "2026-03-14 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000002,
+        "calendar_purpose": "private",
+        "author_id": 8501001,
+        "self_authored": true
+      },
+      {
+        "event_id": "ead882d902c94351a3160041bd47718f",
+        "title": "건강검진",
+        "start_at_ts": "2026-03-13 15:30:00",
+        "end_at_ts": "2026-03-13 16:30:00",
+        "all_day": false,
+        "calendar_id": 90000002,
+        "calendar_purpose": "private",
+        "author_id": 8501001,
+        "self_authored": true
+      },
+      {
+        "event_id": "734accc5c5e74ebca22f87a8e394b8f5",
+        "title": "필라테스",
+        "start_at_ts": "2026-03-13 10:00:00",
+        "end_at_ts": "2026-03-13 11:30:00",
+        "all_day": false,
+        "calendar_id": 90000002,
+        "calendar_purpose": "private",
+        "author_id": 8501001,
+        "self_authored": true
+      },
+      {
+        "event_id": "2cf747726b1e43ff959b9b7a013baa4c",
+        "title": "OFF",
+        "start_at_ts": "2026-03-13 00:00:00",
+        "end_at_ts": "2026-03-13 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000002,
+        "calendar_purpose": "private",
+        "author_id": 8501001,
+        "self_authored": true
+      },
+      {
+        "event_id": "bb829f3f83c64981af75afc60931a7d0",
+        "title": "N",
+        "start_at_ts": "2026-03-11 00:00:00",
+        "end_at_ts": "2026-03-11 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000002,
+        "calendar_purpose": "private",
+        "author_id": 8501001,
+        "self_authored": true
+      },
+      {
+        "event_id": "619b861188f841fa9fd8f0242c9fda6f",
+        "title": "재민 출장",
+        "start_at_ts": "2026-03-11 00:00:00",
+        "end_at_ts": "2026-03-11 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000001,
+        "calendar_purpose": "family",
+        "author_id": 8501001,
+        "self_authored": true
+      },
+      {
+        "event_id": "a4077de1411545f08bed5c61ba9fbd6c",
+        "title": "수진 건강검진",
+        "start_at_ts": "2026-03-10 08:00:00",
+        "end_at_ts": "2026-03-10 12:00:00",
+        "all_day": false,
+        "calendar_id": 90000001,
+        "calendar_purpose": "family",
+        "author_id": 8501001,
+        "self_authored": true
+      },
+      {
+        "event_id": "785583c80bca411d8de41a8f05ee7f93",
+        "title": "야",
+        "start_at_ts": "2026-03-10 00:00:00",
+        "end_at_ts": "2026-03-10 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000002,
+        "calendar_purpose": "private",
+        "author_id": 8501001,
+        "self_authored": true
+      },
+      {
+        "event_id": "e7a9d993ceae4a8f9dd89d937f5f2af8",
+        "title": "E",
+        "start_at_ts": "2026-03-09 00:00:00",
+        "end_at_ts": "2026-03-09 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000002,
+        "calendar_purpose": "private",
+        "author_id": 8501001,
+        "self_authored": true
+      },
+      {
+        "event_id": "6e193e55d9e44c3bab728df5e167fd56",
+        "title": "E",
+        "start_at_ts": "2026-03-08 00:00:00",
+        "end_at_ts": "2026-03-08 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000002,
+        "calendar_purpose": "private",
+        "author_id": 8501001,
+        "self_authored": true
+      },
+      {
+        "event_id": "c6a136ffc183464ea40c508cd9ff8e5a",
+        "title": "장보기",
+        "start_at_ts": "2026-03-07 11:00:00",
+        "end_at_ts": "2026-03-07 13:00:00",
+        "all_day": false,
+        "calendar_id": 90000001,
+        "calendar_purpose": "family",
+        "author_id": 8501002,
+        "self_authored": false
+      },
+      {
+        "event_id": "342350edaff94116926ada533ab0647b",
+        "title": "주",
+        "start_at_ts": "2026-03-07 00:00:00",
+        "end_at_ts": "2026-03-07 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000002,
+        "calendar_purpose": "private",
+        "author_id": 8501001,
+        "self_authored": true
+      },
+      {
+        "event_id": "53bc8f9360934081a9bf9298da89a691",
+        "title": "수진 OFF",
+        "start_at_ts": "2026-03-07 00:00:00",
+        "end_at_ts": "2026-03-07 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000001,
+        "calendar_purpose": "family",
+        "author_id": 8501001,
+        "self_authored": true
+      },
+      {
+        "event_id": "a5fdee4af37f4bbfb24c8d1115158000",
+        "title": "D",
+        "start_at_ts": "2026-03-06 00:00:00",
+        "end_at_ts": "2026-03-06 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000002,
+        "calendar_purpose": "private",
+        "author_id": 8501001,
+        "self_authored": true
+      }
+    ],
+    "data_limits": [
+      "나이/직업/관계 등 명시 프로필 없음(제공 users.json 필드만 존재)",
+      "캘린더에 보이는 이벤트만 관측; 비공개 추정 불가"
+    ]
+  },
+  "llm_narrative_error": "Error code: 400 - {'error': {'message': 'Authentication Error - Expired Key. Key Expiry time 2026-05-14 14:59:59.795000+00:00 and current time 2026-05-14 19:58:33.138622+00:00', 'type': 'expired_key', 'param': 'sk-...pFdA', 'code': '400'}}",
+  "deterministic_narrative": "관측 기간(가시 이벤트): 2026-01-01 ~ 2026-03-31\n보이는 일정 수: 152, 그중 본인이 작성: 109\n캘린더 용도별 개수: {'private': 90, 'family': 62}\n본인 작성 상위 제목: [{'title': 'E', 'count': 11}, {'title': '필라테스', 'count': 10}, {'title': 'N', 'count': 10}, {'title': 'OFF', 'count': 8}, {'title': 'D', 'count': 8}]"
+}

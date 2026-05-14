@@ -1,0 +1,578 @@
+{
+  "user_id": 8501003,
+  "generated_at": "2026-05-14T19:58:32.952486+00:00",
+  "structured_profile": {
+    "user_id": 8501003,
+    "profile_device": {
+      "timezone": "Asia/Seoul",
+      "city": "Seoul",
+      "lang": "ko",
+      "os_name": "android"
+    },
+    "calendars": [
+      {
+        "calendar_id": 90000001,
+        "name": "우리가족🏠",
+        "purpose_normalized": "family",
+        "role": 0,
+        "calendar_author_id": 8501002,
+        "other_member_user_ids": [
+          8501001,
+          8501002
+        ]
+      },
+      {
+        "calendar_id": 90000004,
+        "name": "캘린더",
+        "purpose_normalized": "private",
+        "role": 1,
+        "calendar_author_id": 8501003,
+        "other_member_user_ids": []
+      },
+      {
+        "calendar_id": 90000005,
+        "name": "우리둘♡",
+        "purpose_normalized": "lover",
+        "role": 1,
+        "calendar_author_id": 8501003,
+        "other_member_user_ids": [
+          8501004
+        ]
+      }
+    ],
+    "activity_summary": {
+      "visible_event_count": 177,
+      "authored_visible_event_count": 110,
+      "first_event_date": "2026-01-01",
+      "last_event_date": "2026-03-31",
+      "analysis_timezone": "Asia/Seoul"
+    },
+    "event_counts_by_calendar_purpose": {
+      "family": 62,
+      "private": 85,
+      "lover": 30
+    },
+    "top_authored_titles": [
+      {
+        "title": "스타벅스",
+        "count": 31
+      },
+      {
+        "title": "스벅~마감",
+        "count": 10
+      },
+      {
+        "title": "스벅 오픈",
+        "count": 7
+      },
+      {
+        "title": "스벅 대타",
+        "count": 6
+      },
+      {
+        "title": "서연 연수",
+        "count": 5
+      },
+      {
+        "title": "중간고사",
+        "count": 4
+      },
+      {
+        "title": "서연 회식",
+        "count": 3
+      },
+      {
+        "title": "전공",
+        "count": 3
+      },
+      {
+        "title": "팀플",
+        "count": 2
+      },
+      {
+        "title": "과외",
+        "count": 2
+      },
+      {
+        "title": "서연 환영회",
+        "count": 2
+      },
+      {
+        "title": "서연 필라테스",
+        "count": 2
+      }
+    ],
+    "weekday_distribution_visible": {
+      "Thursday": 21,
+      "Saturday": 35,
+      "Sunday": 36,
+      "Monday": 23,
+      "Tuesday": 18,
+      "Wednesday": 19,
+      "Friday": 25
+    },
+    "hour_of_day_distribution_timed_visible": {
+      "0": 3,
+      "1": 1,
+      "6": 7,
+      "8": 3,
+      "9": 18,
+      "10": 17,
+      "11": 6,
+      "12": 5,
+      "13": 5,
+      "14": 45,
+      "15": 2,
+      "18": 9,
+      "19": 6
+    },
+    "recent_visible_events_sample": [
+      {
+        "event_id": "53d4949a99e4461a9e743f97b301750e",
+        "title": "스타벅스",
+        "start_at_ts": "2026-03-31 09:00:00",
+        "end_at_ts": "2026-03-31 17:00:00",
+        "all_day": false,
+        "calendar_id": 90000004,
+        "calendar_purpose": "private",
+        "author_id": 8501003,
+        "self_authored": true
+      },
+      {
+        "event_id": "47e2741b65764f49a844655931cdf365",
+        "title": "스타벅스",
+        "start_at_ts": "2026-03-30 14:00:00",
+        "end_at_ts": "2026-03-30 22:00:00",
+        "all_day": false,
+        "calendar_id": 90000004,
+        "calendar_purpose": "private",
+        "author_id": 8501003,
+        "self_authored": true
+      },
+      {
+        "event_id": "ebd3c3e2aaaa43e4a616678412908153",
+        "title": "ㅋㅋ",
+        "start_at_ts": "2026-03-30 00:00:00",
+        "end_at_ts": "2026-03-30 23:59:00",
+        "all_day": false,
+        "calendar_id": 90000004,
+        "calendar_purpose": "private",
+        "author_id": 8501003,
+        "self_authored": true
+      },
+      {
+        "event_id": "16a552269d8f40679522610ca41ef4f2",
+        "title": "스벅~마감",
+        "start_at_ts": "2026-03-29 14:00:00",
+        "end_at_ts": "2026-03-29 22:00:00",
+        "all_day": false,
+        "calendar_id": 90000004,
+        "calendar_purpose": "private",
+        "author_id": 8501003,
+        "self_authored": true
+      },
+      {
+        "event_id": "7ebdde1730244478b69a4156cb1291ce",
+        "title": "스벅 대타",
+        "start_at_ts": "2026-03-28 14:00:00",
+        "end_at_ts": "2026-03-28 22:00:00",
+        "all_day": false,
+        "calendar_id": 90000004,
+        "calendar_purpose": "private",
+        "author_id": 8501003,
+        "self_authored": true
+      },
+      {
+        "event_id": "c846b8aa276b46928bc7f897ee5d8bfc",
+        "title": "과제",
+        "start_at_ts": "2026-03-28 13:00:00",
+        "end_at_ts": "2026-03-28 15:00:00",
+        "all_day": false,
+        "calendar_id": 90000004,
+        "calendar_purpose": "private",
+        "author_id": 8501003,
+        "self_authored": true
+      },
+      {
+        "event_id": "4dd28d87f23d47bba1c8d1d7f9a6becc",
+        "title": "가족사진",
+        "start_at_ts": "2026-03-28 10:00:00",
+        "end_at_ts": "2026-03-28 12:00:00",
+        "all_day": false,
+        "calendar_id": 90000001,
+        "calendar_purpose": "family",
+        "author_id": 8501001,
+        "self_authored": false
+      },
+      {
+        "event_id": "f31b5f3000ea405d88284cf9c0d02492",
+        "title": "벚꽃🌸",
+        "start_at_ts": "2026-03-28 10:00:00",
+        "end_at_ts": "2026-03-28 17:00:00",
+        "all_day": false,
+        "calendar_id": 90000005,
+        "calendar_purpose": "lover",
+        "author_id": 8501003,
+        "self_authored": true
+      },
+      {
+        "event_id": "8f99f12c198342309ecaefca8cbaf58a",
+        "title": "스벅 대타",
+        "start_at_ts": "2026-03-27 14:00:00",
+        "end_at_ts": "2026-03-27 22:00:00",
+        "all_day": false,
+        "calendar_id": 90000004,
+        "calendar_purpose": "private",
+        "author_id": 8501003,
+        "self_authored": true
+      },
+      {
+        "event_id": "8b26e1c0cc25447f9dc4d088b8f2dec6",
+        "title": "기말 레포트",
+        "start_at_ts": "2026-03-27 00:00:00",
+        "end_at_ts": "2026-03-27 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000004,
+        "calendar_purpose": "private",
+        "author_id": 8501003,
+        "self_authored": true
+      },
+      {
+        "event_id": "49c2c73281b6488a9b02b7d402f7a750",
+        "title": "스타벅스",
+        "start_at_ts": "2026-03-25 09:00:00",
+        "end_at_ts": "2026-03-25 17:00:00",
+        "all_day": false,
+        "calendar_id": 90000004,
+        "calendar_purpose": "private",
+        "author_id": 8501003,
+        "self_authored": true
+      },
+      {
+        "event_id": "fee461a2c29441dbbf73b95d440666e4",
+        "title": "월세",
+        "start_at_ts": "2026-03-25 00:00:00",
+        "end_at_ts": "2026-03-25 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000001,
+        "calendar_purpose": "family",
+        "author_id": 8501002,
+        "self_authored": false
+      },
+      {
+        "event_id": "c73b53793764438cbfcd8142e39e3416",
+        "title": "스타벅스",
+        "start_at_ts": "2026-03-24 09:00:00",
+        "end_at_ts": "2026-03-24 17:00:00",
+        "all_day": false,
+        "calendar_id": 90000004,
+        "calendar_purpose": "private",
+        "author_id": 8501003,
+        "self_authored": true
+      },
+      {
+        "event_id": "ca7215530b7a45e79b5077f5eedb2ec3",
+        "title": "실험",
+        "start_at_ts": "2026-03-22 10:00:00",
+        "end_at_ts": "2026-03-22 12:00:00",
+        "all_day": false,
+        "calendar_id": 90000004,
+        "calendar_purpose": "private",
+        "author_id": 8501003,
+        "self_authored": true
+      },
+      {
+        "event_id": "f21fc85e259d46f2b0cb9ed12328a137",
+        "title": "장보기",
+        "start_at_ts": "2026-03-22 10:00:00",
+        "end_at_ts": "2026-03-22 12:00:00",
+        "all_day": false,
+        "calendar_id": 90000001,
+        "calendar_purpose": "family",
+        "author_id": 8501002,
+        "self_authored": false
+      },
+      {
+        "event_id": "ffc7f9004f304a87b2fcf50239bd5bb4",
+        "title": "스벅 오픈",
+        "start_at_ts": "2026-03-22 06:00:00",
+        "end_at_ts": "2026-03-22 14:00:00",
+        "all_day": false,
+        "calendar_id": 90000004,
+        "calendar_purpose": "private",
+        "author_id": 8501003,
+        "self_authored": true
+      },
+      {
+        "event_id": "95ed2c140fbf434b844d257ec0b7764a",
+        "title": "결혼기념일",
+        "start_at_ts": "2026-03-22 00:00:00",
+        "end_at_ts": "2026-03-22 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000001,
+        "calendar_purpose": "family",
+        "author_id": 8501002,
+        "self_authored": false
+      },
+      {
+        "event_id": "4c130f22ffc1464fa38cc8318d8015b3",
+        "title": "데이트",
+        "start_at_ts": "2026-03-21 15:00:00",
+        "end_at_ts": "2026-03-21 22:00:00",
+        "all_day": false,
+        "calendar_id": 90000005,
+        "calendar_purpose": "lover",
+        "author_id": 8501004,
+        "self_authored": false
+      },
+      {
+        "event_id": "219e934d6f3c488c82e12115cace877f",
+        "title": "과외",
+        "start_at_ts": "2026-03-21 14:00:00",
+        "end_at_ts": "2026-03-21 16:00:00",
+        "all_day": false,
+        "calendar_id": 90000004,
+        "calendar_purpose": "private",
+        "author_id": 8501003,
+        "self_authored": true
+      },
+      {
+        "event_id": "48234195f38d42fd9299bb7a55ad7f00",
+        "title": "하준 환송회",
+        "start_at_ts": "2026-03-20 18:00:00",
+        "end_at_ts": "2026-03-20 21:00:00",
+        "all_day": false,
+        "calendar_id": 90000001,
+        "calendar_purpose": "family",
+        "author_id": 8501002,
+        "self_authored": false
+      },
+      {
+        "event_id": "cd498c93cfae4e8d8db76f0471f242cd",
+        "title": "관리비",
+        "start_at_ts": "2026-03-20 00:00:00",
+        "end_at_ts": "2026-03-20 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000001,
+        "calendar_purpose": "family",
+        "author_id": 8501002,
+        "self_authored": false
+      },
+      {
+        "event_id": "45b696bade3a4c04ba30c46f890a8ec7",
+        "title": "스벅~마감",
+        "start_at_ts": "2026-03-19 14:00:00",
+        "end_at_ts": "2026-03-19 22:00:00",
+        "all_day": false,
+        "calendar_id": 90000004,
+        "calendar_purpose": "private",
+        "author_id": 8501003,
+        "self_authored": true
+      },
+      {
+        "event_id": "5189a0e21d014c7eb32c94e2912c412f",
+        "title": "중간고사",
+        "start_at_ts": "2026-03-19 00:00:00",
+        "end_at_ts": "2026-03-19 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000004,
+        "calendar_purpose": "private",
+        "author_id": 8501003,
+        "self_authored": true
+      },
+      {
+        "event_id": "6f93dbd598684f2f9d0fffcc89bfba99",
+        "title": "스타벅스",
+        "start_at_ts": "2026-03-18 09:00:00",
+        "end_at_ts": "2026-03-18 17:00:00",
+        "all_day": false,
+        "calendar_id": 90000004,
+        "calendar_purpose": "private",
+        "author_id": 8501003,
+        "self_authored": true
+      },
+      {
+        "event_id": "5043d7f190104fd5a62b8bcbc166af27",
+        "title": "중간고사",
+        "start_at_ts": "2026-03-18 00:00:00",
+        "end_at_ts": "2026-03-18 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000004,
+        "calendar_purpose": "private",
+        "author_id": 8501003,
+        "self_authored": true
+      },
+      {
+        "event_id": "c0166ce6443348f29b2a2d91e2ec4e96",
+        "title": "중간고사",
+        "start_at_ts": "2026-03-17 00:00:00",
+        "end_at_ts": "2026-03-17 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000004,
+        "calendar_purpose": "private",
+        "author_id": 8501003,
+        "self_authored": true
+      },
+      {
+        "event_id": "94bfc11e90cb482fad6b09c5c133c208",
+        "title": "스타벅스",
+        "start_at_ts": "2026-03-16 14:00:00",
+        "end_at_ts": "2026-03-16 22:00:00",
+        "all_day": false,
+        "calendar_id": 90000004,
+        "calendar_purpose": "private",
+        "author_id": 8501003,
+        "self_authored": true
+      },
+      {
+        "event_id": "72c0d00735a049cd913caf28ef18e7ce",
+        "title": "중간고사",
+        "start_at_ts": "2026-03-16 00:00:00",
+        "end_at_ts": "2026-03-16 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000004,
+        "calendar_purpose": "private",
+        "author_id": 8501003,
+        "self_authored": true
+      },
+      {
+        "event_id": "dbd24b90b9c448049f428d6a0283e340",
+        "title": "스벅~마감",
+        "start_at_ts": "2026-03-15 14:00:00",
+        "end_at_ts": "2026-03-15 22:00:00",
+        "all_day": false,
+        "calendar_id": 90000004,
+        "calendar_purpose": "private",
+        "author_id": 8501003,
+        "self_authored": true
+      },
+      {
+        "event_id": "041f99abbce04b9fb41cab4db3fe33e2",
+        "title": "마트",
+        "start_at_ts": "2026-03-15 14:00:00",
+        "end_at_ts": "2026-03-15 16:00:00",
+        "all_day": false,
+        "calendar_id": 90000001,
+        "calendar_purpose": "family",
+        "author_id": 8501001,
+        "self_authored": false
+      },
+      {
+        "event_id": "a48c3e258eb54627aab71a9bb3563cc4",
+        "title": "수진 생일🎂",
+        "start_at_ts": "2026-03-15 00:00:00",
+        "end_at_ts": "2026-03-15 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000001,
+        "calendar_purpose": "family",
+        "author_id": 8501002,
+        "self_authored": false
+      },
+      {
+        "event_id": "1895c7e385f843af815c26bfa9e676dc",
+        "title": "서연 본가",
+        "start_at_ts": "2026-03-15 00:00:00",
+        "end_at_ts": "2026-03-15 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000005,
+        "calendar_purpose": "lover",
+        "author_id": 8501003,
+        "self_authored": true
+      },
+      {
+        "event_id": "452d2ead1b85450d84f5c166ff280f42",
+        "title": "술약?",
+        "start_at_ts": "2026-03-14 18:00:00",
+        "end_at_ts": "2026-03-14 21:00:00",
+        "all_day": false,
+        "calendar_id": 90000004,
+        "calendar_purpose": "private",
+        "author_id": 8501003,
+        "self_authored": true
+      },
+      {
+        "event_id": "dca470acd7444dbda9b698203deabcda",
+        "title": "스타벅스",
+        "start_at_ts": "2026-03-14 14:00:00",
+        "end_at_ts": "2026-03-14 22:00:00",
+        "all_day": false,
+        "calendar_id": 90000004,
+        "calendar_purpose": "private",
+        "author_id": 8501003,
+        "self_authored": true
+      },
+      {
+        "event_id": "62edaf009b9949e49868ec486f16e866",
+        "title": "서연이네",
+        "start_at_ts": "2026-03-14 12:00:00",
+        "end_at_ts": "2026-03-14 18:00:00",
+        "all_day": false,
+        "calendar_id": 90000005,
+        "calendar_purpose": "lover",
+        "author_id": 8501003,
+        "self_authored": true
+      },
+      {
+        "event_id": "f81ce7f6f966489ab9f8d6cb811ba1e2",
+        "title": "하준 이사",
+        "start_at_ts": "2026-03-14 09:00:00",
+        "end_at_ts": "2026-03-14 18:00:00",
+        "all_day": false,
+        "calendar_id": 90000001,
+        "calendar_purpose": "family",
+        "author_id": 8501002,
+        "self_authored": false
+      },
+      {
+        "event_id": "84c9c4a5523f4055ba52d091785d9d58",
+        "title": "알바 TBD",
+        "start_at_ts": "2026-03-13 18:00:00",
+        "end_at_ts": "2026-03-13 21:00:00",
+        "all_day": false,
+        "calendar_id": 90000004,
+        "calendar_purpose": "private",
+        "author_id": 8501003,
+        "self_authored": true
+      },
+      {
+        "event_id": "825667c8b02a439aa1de15bed4a31f21",
+        "title": "스타벅스",
+        "start_at_ts": "2026-03-12 14:00:00",
+        "end_at_ts": "2026-03-12 22:00:00",
+        "all_day": false,
+        "calendar_id": 90000004,
+        "calendar_purpose": "private",
+        "author_id": 8501003,
+        "self_authored": true
+      },
+      {
+        "event_id": "94e7c22da73b4190ab6bc8e65c8fad25",
+        "title": "랩미팅",
+        "start_at_ts": "2026-03-12 09:00:00",
+        "end_at_ts": "2026-03-12 11:00:00",
+        "all_day": false,
+        "calendar_id": 90000004,
+        "calendar_purpose": "private",
+        "author_id": 8501003,
+        "self_authored": true
+      },
+      {
+        "event_id": "87015a0ddc5546419dc1b8c006782518",
+        "title": "스타벅스",
+        "start_at_ts": "2026-03-11 09:00:00",
+        "end_at_ts": "2026-03-11 17:00:00",
+        "all_day": false,
+        "calendar_id": 90000004,
+        "calendar_purpose": "private",
+        "author_id": 8501003,
+        "self_authored": true
+      }
+    ],
+    "data_limits": [
+      "나이/직업/관계 등 명시 프로필 없음(제공 users.json 필드만 존재)",
+      "캘린더에 보이는 이벤트만 관측; 비공개 추정 불가"
+    ]
+  },
+  "llm_narrative_error": "Error code: 400 - {'error': {'message': 'Authentication Error - Expired Key. Key Expiry time 2026-05-14 14:59:59.795000+00:00 and current time 2026-05-14 19:58:33.263901+00:00', 'type': 'expired_key', 'param': 'sk-...pFdA', 'code': '400'}}",
+  "deterministic_narrative": "관측 기간(가시 이벤트): 2026-01-01 ~ 2026-03-31\n보이는 일정 수: 177, 그중 본인이 작성: 110\n캘린더 용도별 개수: {'family': 62, 'private': 85, 'lover': 30}\n본인 작성 상위 제목: [{'title': '스타벅스', 'count': 31}, {'title': '스벅~마감', 'count': 10}, {'title': '스벅 오픈', 'count': 7}, {'title': '스벅 대타', 'count': 6}, {'title': '서연 연수', 'count': 5}]"
+}

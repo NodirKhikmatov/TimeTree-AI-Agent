@@ -1,0 +1,564 @@
+{
+  "user_id": 8501002,
+  "generated_at": "2026-05-14T19:58:32.889129+00:00",
+  "structured_profile": {
+    "user_id": 8501002,
+    "profile_device": {
+      "timezone": "Asia/Seoul",
+      "city": "Seoul",
+      "lang": "ko",
+      "os_name": "android"
+    },
+    "calendars": [
+      {
+        "calendar_id": 90000001,
+        "name": "우리가족🏠",
+        "purpose_normalized": "family",
+        "role": 1,
+        "calendar_author_id": 8501002,
+        "other_member_user_ids": [
+          8501001,
+          8501003
+        ]
+      },
+      {
+        "calendar_id": 90000003,
+        "name": "개인",
+        "purpose_normalized": "private",
+        "role": 1,
+        "calendar_author_id": 8501002,
+        "other_member_user_ids": []
+      }
+    ],
+    "activity_summary": {
+      "visible_event_count": 113,
+      "authored_visible_event_count": 94,
+      "first_event_date": "2026-01-01",
+      "last_event_date": "2026-03-30",
+      "analysis_timezone": "Asia/Seoul"
+    },
+    "event_counts_by_calendar_purpose": {
+      "family": 62,
+      "private": 51
+    },
+    "top_authored_titles": [
+      {
+        "title": "정례회의",
+        "count": 13
+      },
+      {
+        "title": "박 과장 1on1",
+        "count": 13
+      },
+      {
+        "title": "장보기",
+        "count": 5
+      },
+      {
+        "title": "하준 용돈",
+        "count": 3
+      },
+      {
+        "title": "건보료",
+        "count": 3
+      },
+      {
+        "title": "카드값",
+        "count": 3
+      },
+      {
+        "title": "관리비",
+        "count": 3
+      },
+      {
+        "title": "월세",
+        "count": 3
+      },
+      {
+        "title": "세금계산서",
+        "count": 3
+      },
+      {
+        "title": "택배",
+        "count": 2
+      },
+      {
+        "title": "마트",
+        "count": 2
+      },
+      {
+        "title": "차검",
+        "count": 2
+      }
+    ],
+    "weekday_distribution_visible": {
+      "Thursday": 11,
+      "Friday": 18,
+      "Saturday": 14,
+      "Sunday": 36,
+      "Monday": 14,
+      "Wednesday": 10,
+      "Tuesday": 10
+    },
+    "hour_of_day_distribution_timed_visible": {
+      "7": 1,
+      "8": 6,
+      "9": 6,
+      "10": 25,
+      "11": 6,
+      "12": 1,
+      "14": 22,
+      "15": 1,
+      "18": 1,
+      "19": 1
+    },
+    "recent_visible_events_sample": [
+      {
+        "event_id": "995a8687b9c84f2ca0f78ff3c568d333",
+        "title": "이 대리 미팅",
+        "start_at_ts": "2026-03-30 10:00:00",
+        "end_at_ts": "2026-03-30 11:00:00",
+        "all_day": false,
+        "calendar_id": 90000003,
+        "calendar_purpose": "private",
+        "author_id": 8501002,
+        "self_authored": true
+      },
+      {
+        "event_id": "04fc3b63b4764938985dde39444dbf34",
+        "title": "박 과장 1on1",
+        "start_at_ts": "2026-03-29 10:00:00",
+        "end_at_ts": "2026-03-29 11:00:00",
+        "all_day": false,
+        "calendar_id": 90000003,
+        "calendar_purpose": "private",
+        "author_id": 8501002,
+        "self_authored": true
+      },
+      {
+        "event_id": "4dd28d87f23d47bba1c8d1d7f9a6becc",
+        "title": "가족사진",
+        "start_at_ts": "2026-03-28 10:00:00",
+        "end_at_ts": "2026-03-28 12:00:00",
+        "all_day": false,
+        "calendar_id": 90000001,
+        "calendar_purpose": "family",
+        "author_id": 8501001,
+        "self_authored": false
+      },
+      {
+        "event_id": "509d85aa014d438f8c5bab4b79fd743d",
+        "title": "세금계산서",
+        "start_at_ts": "2026-03-28 00:00:00",
+        "end_at_ts": "2026-03-28 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000003,
+        "calendar_purpose": "private",
+        "author_id": 8501002,
+        "self_authored": true
+      },
+      {
+        "event_id": "c3a9cb63190f4a1da1d54c8a78a723b8",
+        "title": "정례회의",
+        "start_at_ts": "2026-03-27 14:00:00",
+        "end_at_ts": "2026-03-27 15:00:00",
+        "all_day": false,
+        "calendar_id": 90000003,
+        "calendar_purpose": "private",
+        "author_id": 8501002,
+        "self_authored": true
+      },
+      {
+        "event_id": "fee461a2c29441dbbf73b95d440666e4",
+        "title": "월세",
+        "start_at_ts": "2026-03-25 00:00:00",
+        "end_at_ts": "2026-03-25 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000001,
+        "calendar_purpose": "family",
+        "author_id": 8501002,
+        "self_authored": true
+      },
+      {
+        "event_id": "e84789af53f242c280de614c33d54cbb",
+        "title": "제안서 발표",
+        "start_at_ts": "2026-03-23 14:00:00",
+        "end_at_ts": "2026-03-23 15:00:00",
+        "all_day": false,
+        "calendar_id": 90000003,
+        "calendar_purpose": "private",
+        "author_id": 8501002,
+        "self_authored": true
+      },
+      {
+        "event_id": "25a2776b431545a8834dffd82981f25e",
+        "title": "박 과장 1on1",
+        "start_at_ts": "2026-03-22 10:00:00",
+        "end_at_ts": "2026-03-22 11:00:00",
+        "all_day": false,
+        "calendar_id": 90000003,
+        "calendar_purpose": "private",
+        "author_id": 8501002,
+        "self_authored": true
+      },
+      {
+        "event_id": "f21fc85e259d46f2b0cb9ed12328a137",
+        "title": "장보기",
+        "start_at_ts": "2026-03-22 10:00:00",
+        "end_at_ts": "2026-03-22 12:00:00",
+        "all_day": false,
+        "calendar_id": 90000001,
+        "calendar_purpose": "family",
+        "author_id": 8501002,
+        "self_authored": true
+      },
+      {
+        "event_id": "ee58cbaf626647e7999df4eac59473e1",
+        "title": "차검",
+        "start_at_ts": "2026-03-22 09:00:00",
+        "end_at_ts": "2026-03-22 10:00:00",
+        "all_day": false,
+        "calendar_id": 90000003,
+        "calendar_purpose": "private",
+        "author_id": 8501002,
+        "self_authored": true
+      },
+      {
+        "event_id": "95ed2c140fbf434b844d257ec0b7764a",
+        "title": "결혼기념일",
+        "start_at_ts": "2026-03-22 00:00:00",
+        "end_at_ts": "2026-03-22 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000001,
+        "calendar_purpose": "family",
+        "author_id": 8501002,
+        "self_authored": true
+      },
+      {
+        "event_id": "48234195f38d42fd9299bb7a55ad7f00",
+        "title": "하준 환송회",
+        "start_at_ts": "2026-03-20 18:00:00",
+        "end_at_ts": "2026-03-20 21:00:00",
+        "all_day": false,
+        "calendar_id": 90000001,
+        "calendar_purpose": "family",
+        "author_id": 8501002,
+        "self_authored": true
+      },
+      {
+        "event_id": "32cc8b1824484665b3f06d872aee811f",
+        "title": "정례회의",
+        "start_at_ts": "2026-03-20 14:00:00",
+        "end_at_ts": "2026-03-20 15:00:00",
+        "all_day": false,
+        "calendar_id": 90000003,
+        "calendar_purpose": "private",
+        "author_id": 8501002,
+        "self_authored": true
+      },
+      {
+        "event_id": "cd498c93cfae4e8d8db76f0471f242cd",
+        "title": "관리비",
+        "start_at_ts": "2026-03-20 00:00:00",
+        "end_at_ts": "2026-03-20 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000001,
+        "calendar_purpose": "family",
+        "author_id": 8501002,
+        "self_authored": true
+      },
+      {
+        "event_id": "041f99abbce04b9fb41cab4db3fe33e2",
+        "title": "마트",
+        "start_at_ts": "2026-03-15 14:00:00",
+        "end_at_ts": "2026-03-15 16:00:00",
+        "all_day": false,
+        "calendar_id": 90000001,
+        "calendar_purpose": "family",
+        "author_id": 8501001,
+        "self_authored": false
+      },
+      {
+        "event_id": "a0908931668d4f6386473036396d61f4",
+        "title": "박 과장 1on1",
+        "start_at_ts": "2026-03-15 10:00:00",
+        "end_at_ts": "2026-03-15 11:00:00",
+        "all_day": false,
+        "calendar_id": 90000003,
+        "calendar_purpose": "private",
+        "author_id": 8501002,
+        "self_authored": true
+      },
+      {
+        "event_id": "df032e4589fa426e8623fe906bc7a1ad",
+        "title": "카드값",
+        "start_at_ts": "2026-03-15 00:00:00",
+        "end_at_ts": "2026-03-15 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000003,
+        "calendar_purpose": "private",
+        "author_id": 8501002,
+        "self_authored": true
+      },
+      {
+        "event_id": "a48c3e258eb54627aab71a9bb3563cc4",
+        "title": "수진 생일🎂",
+        "start_at_ts": "2026-03-15 00:00:00",
+        "end_at_ts": "2026-03-15 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000001,
+        "calendar_purpose": "family",
+        "author_id": 8501002,
+        "self_authored": true
+      },
+      {
+        "event_id": "f81ce7f6f966489ab9f8d6cb811ba1e2",
+        "title": "하준 이사",
+        "start_at_ts": "2026-03-14 09:00:00",
+        "end_at_ts": "2026-03-14 18:00:00",
+        "all_day": false,
+        "calendar_id": 90000001,
+        "calendar_purpose": "family",
+        "author_id": 8501002,
+        "self_authored": true
+      },
+      {
+        "event_id": "c502a946b27a4e5d9cd82b7f5f6948a9",
+        "title": "정례회의",
+        "start_at_ts": "2026-03-13 14:00:00",
+        "end_at_ts": "2026-03-13 15:00:00",
+        "all_day": false,
+        "calendar_id": 90000003,
+        "calendar_purpose": "private",
+        "author_id": 8501002,
+        "self_authored": true
+      },
+      {
+        "event_id": "619b861188f841fa9fd8f0242c9fda6f",
+        "title": "재민 출장",
+        "start_at_ts": "2026-03-11 00:00:00",
+        "end_at_ts": "2026-03-11 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000001,
+        "calendar_purpose": "family",
+        "author_id": 8501001,
+        "self_authored": false
+      },
+      {
+        "event_id": "a4077de1411545f08bed5c61ba9fbd6c",
+        "title": "수진 건강검진",
+        "start_at_ts": "2026-03-10 08:00:00",
+        "end_at_ts": "2026-03-10 12:00:00",
+        "all_day": false,
+        "calendar_id": 90000001,
+        "calendar_purpose": "family",
+        "author_id": 8501001,
+        "self_authored": false
+      },
+      {
+        "event_id": "de356c36cda844c28a87c6038a4dbea7",
+        "title": "건보료",
+        "start_at_ts": "2026-03-10 00:00:00",
+        "end_at_ts": "2026-03-10 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000003,
+        "calendar_purpose": "private",
+        "author_id": 8501002,
+        "self_authored": true
+      },
+      {
+        "event_id": "6de39296a0894c5a955be7163bfb6f44",
+        "title": "박 과장 1on1",
+        "start_at_ts": "2026-03-08 10:00:00",
+        "end_at_ts": "2026-03-08 11:00:00",
+        "all_day": false,
+        "calendar_id": 90000003,
+        "calendar_purpose": "private",
+        "author_id": 8501002,
+        "self_authored": true
+      },
+      {
+        "event_id": "c6a136ffc183464ea40c508cd9ff8e5a",
+        "title": "장보기",
+        "start_at_ts": "2026-03-07 11:00:00",
+        "end_at_ts": "2026-03-07 13:00:00",
+        "all_day": false,
+        "calendar_id": 90000001,
+        "calendar_purpose": "family",
+        "author_id": 8501002,
+        "self_authored": true
+      },
+      {
+        "event_id": "53bc8f9360934081a9bf9298da89a691",
+        "title": "수진 OFF",
+        "start_at_ts": "2026-03-07 00:00:00",
+        "end_at_ts": "2026-03-07 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000001,
+        "calendar_purpose": "family",
+        "author_id": 8501001,
+        "self_authored": false
+      },
+      {
+        "event_id": "75d83619c2e54d05b0a44744b439a20c",
+        "title": "정례회의",
+        "start_at_ts": "2026-03-06 14:00:00",
+        "end_at_ts": "2026-03-06 15:00:00",
+        "all_day": false,
+        "calendar_id": 90000003,
+        "calendar_purpose": "private",
+        "author_id": 8501002,
+        "self_authored": true
+      },
+      {
+        "event_id": "0f92e660a5d0432a9fd27cabed1d91d5",
+        "title": "미팅@강남",
+        "start_at_ts": "2026-03-05 14:00:00",
+        "end_at_ts": "2026-03-05 15:00:00",
+        "all_day": false,
+        "calendar_id": 90000003,
+        "calendar_purpose": "private",
+        "author_id": 8501002,
+        "self_authored": true
+      },
+      {
+        "event_id": "2806d32b65a547e8b5c07019c0ba347a",
+        "title": "하준 과외비",
+        "start_at_ts": "2026-03-05 00:00:00",
+        "end_at_ts": "2026-03-05 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000001,
+        "calendar_purpose": "family",
+        "author_id": 8501001,
+        "self_authored": false
+      },
+      {
+        "event_id": "86d1a859faec49b780849ca8647b5979",
+        "title": "헬스",
+        "start_at_ts": "2026-03-02 09:00:00",
+        "end_at_ts": "2026-03-02 10:00:00",
+        "all_day": false,
+        "calendar_id": 90000003,
+        "calendar_purpose": "private",
+        "author_id": 8501002,
+        "self_authored": true
+      },
+      {
+        "event_id": "dc8bc675a3ee4974bb048464c38cca64",
+        "title": "수진 야간",
+        "start_at_ts": "2026-03-02 00:00:00",
+        "end_at_ts": "2026-03-02 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000001,
+        "calendar_purpose": "family",
+        "author_id": 8501002,
+        "self_authored": true
+      },
+      {
+        "event_id": "8344baa892084580885c860e0d04f04e",
+        "title": "박 과장 1on1",
+        "start_at_ts": "2026-03-01 10:00:00",
+        "end_at_ts": "2026-03-01 11:00:00",
+        "all_day": false,
+        "calendar_id": 90000003,
+        "calendar_purpose": "private",
+        "author_id": 8501002,
+        "self_authored": true
+      },
+      {
+        "event_id": "db029062119b447888a96c7e4af9c251",
+        "title": "시댁",
+        "start_at_ts": "2026-03-01 10:00:00",
+        "end_at_ts": "2026-03-01 17:00:00",
+        "all_day": false,
+        "calendar_id": 90000001,
+        "calendar_purpose": "family",
+        "author_id": 8501001,
+        "self_authored": false
+      },
+      {
+        "event_id": "ce333552a1004e5da106a452a00c53b6",
+        "title": "하준 용돈",
+        "start_at_ts": "2026-03-01 00:00:00",
+        "end_at_ts": "2026-03-01 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000001,
+        "calendar_purpose": "family",
+        "author_id": 8501002,
+        "self_authored": true
+      },
+      {
+        "event_id": "e178455a42b14033ba345597682b6d1d",
+        "title": "세금계산서",
+        "start_at_ts": "2026-02-28 00:00:00",
+        "end_at_ts": "2026-02-28 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000003,
+        "calendar_purpose": "private",
+        "author_id": 8501002,
+        "self_authored": true
+      },
+      {
+        "event_id": "e1ff1bf1018941429be10a25ca7ab6c4",
+        "title": "하준 생일🎂",
+        "start_at_ts": "2026-02-28 00:00:00",
+        "end_at_ts": "2026-02-28 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000001,
+        "calendar_purpose": "family",
+        "author_id": 8501002,
+        "self_authored": true
+      },
+      {
+        "event_id": "02c689a2b9664ea28497ce1b53b533a9",
+        "title": "정례회의",
+        "start_at_ts": "2026-02-27 14:00:00",
+        "end_at_ts": "2026-02-27 15:00:00",
+        "all_day": false,
+        "calendar_id": 90000003,
+        "calendar_purpose": "private",
+        "author_id": 8501002,
+        "self_authored": true
+      },
+      {
+        "event_id": "5be19349a0fc495b9365b7d580decfc0",
+        "title": "월세",
+        "start_at_ts": "2026-02-25 00:00:00",
+        "end_at_ts": "2026-02-25 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000001,
+        "calendar_purpose": "family",
+        "author_id": 8501002,
+        "self_authored": true
+      },
+      {
+        "event_id": "f28418c878a64625bd8a0ca70a5f2a68",
+        "title": "하준 등록금",
+        "start_at_ts": "2026-02-25 00:00:00",
+        "end_at_ts": "2026-02-25 00:00:00",
+        "all_day": true,
+        "calendar_id": 90000001,
+        "calendar_purpose": "family",
+        "author_id": 8501001,
+        "self_authored": false
+      },
+      {
+        "event_id": "618386e2c6d54965a2ad67a20a72842b",
+        "title": "마트",
+        "start_at_ts": "2026-02-22 15:00:00",
+        "end_at_ts": "2026-02-22 17:00:00",
+        "all_day": false,
+        "calendar_id": 90000001,
+        "calendar_purpose": "family",
+        "author_id": 8501002,
+        "self_authored": true
+      }
+    ],
+    "data_limits": [
+      "나이/직업/관계 등 명시 프로필 없음(제공 users.json 필드만 존재)",
+      "캘린더에 보이는 이벤트만 관측; 비공개 추정 불가"
+    ]
+  },
+  "llm_narrative_error": "Error code: 400 - {'error': {'message': 'Authentication Error - Expired Key. Key Expiry time 2026-05-14 14:59:59.795000+00:00 and current time 2026-05-14 19:58:33.200265+00:00', 'type': 'expired_key', 'param': 'sk-...pFdA', 'code': '400'}}",
+  "deterministic_narrative": "관측 기간(가시 이벤트): 2026-01-01 ~ 2026-03-30\n보이는 일정 수: 113, 그중 본인이 작성: 94\n캘린더 용도별 개수: {'family': 62, 'private': 51}\n본인 작성 상위 제목: [{'title': '정례회의', 'count': 13}, {'title': '박 과장 1on1', 'count': 13}, {'title': '장보기', 'count': 5}, {'title': '하준 용돈', 'count': 3}, {'title': '건보료', 'count': 3}]"
+}
